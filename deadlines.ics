@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Open Calls//Deadlines//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Open Calls deadlines
+BEGIN:VEVENT
+UID:442f2630d7668e819a6f@opencalls
+DTSTAMP:20261219T172753Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Subsidie aanvragen voor regioprojecten rond het thema Vri
+ jheid
+DESCRIPTION:Provincie Gelderland: Talentontwikkeling makers · https://www.
+ gelderland.nl/subsidies/vrijheid
+URL:https://boazhoek.github.io/opencalls-site/#/call/subsidie-aanvragen-voo
+ r-regioprojecten-rond-het-thema-vrijheid-provincie-gelderland-talent
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Subsidie aanvragen voor regioprojecten rond het 
+ thema Vrijheid
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3bfd55fbd109735526f6@opencalls
+DTSTAMP:20261219T172753Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Deadline: Subsidie biodiversiteit en landschap
+DESCRIPTION:Provincie Gelderland: Talentontwikkeling makers · https://www.
+ gelderland.nl/subsidies/biodiversiteit-en-landschap
+URL:https://boazhoek.github.io/opencalls-site/#/call/subsidie-biodiversitei
+ t-en-landschap-provincie-gelderland-talentontwikkeling-makers
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Subsidie biodiversiteit en landschap
+END:VALARM
+END:VEVENT
+END:VCALENDAR
