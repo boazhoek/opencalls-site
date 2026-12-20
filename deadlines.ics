@@ -335,6 +335,21 @@ DESCRIPTION:One week left: Open Call Maker Festival Twente 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:0e4c3b2c51f8c420729a@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Deadline: Bijdrage Heij Konijn Fonds
+DESCRIPTION:Heij Konijn Fonds · https://www.heijkonijn.nl/aanvragen
+URL:https://boazhoek.github.io/opencalls-site/#/call/bijdrage-heij-konijn-f
+ onds-heij-konijn-fonds
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Bijdrage Heij Konijn Fonds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3bfd55fbd109735526f6@opencalls
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270903
