@@ -4,6 +4,23 @@ PRODID:-//Open Calls//Deadlines//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Open Calls deadlines
 BEGIN:VEVENT
+UID:7a4f22d989f4519d7160@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Salon van de Maassteden – oproep kunstenaars
+DESCRIPTION:Stedelijk Museum Schiedam · https://www.rodi.nl/hoekvanholland
+ /nieuws/124645/stedelijk-museum-schiedam-zoekt-kunstenaars-uit-hoek-van-ho
+ lland
+URL:https://boazhoek.github.io/opencalls-site/#/call/salon-van-de-maasstede
+ n-oproep-kunstenaars-stedelijk-museum-schiedam
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Salon van de Maassteden – oproep kunstenaars
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:442f2630d7668e819a6f@opencalls
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -19,6 +36,302 @@ ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:One week left: Subsidie aanvragen voor regioprojecten rond het 
  thema Vrijheid
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71cc0c8c8824677d19a4@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Impulssubsidie cultuur gemeente Utrecht
+DESCRIPTION:Gemeente Utrecht · https://loket.digitaal.utrecht.nl/nl/produc
+ ten/impulssubsidie-cultuur-aanvragen
+URL:https://boazhoek.github.io/opencalls-site/#/call/impulssubsidie-cultuur
+ -gemeente-utrecht-gemeente-utrecht
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Impulssubsidie cultuur gemeente Utrecht
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:550f29174c08ec1966c7@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Open call ontwerp AKF Award (kleinkunstwerk)
+DESCRIPTION:Amsterdams Kleinkunst Festival · https://akf.nl/opencallkleink
+ unstwerk/
+URL:https://boazhoek.github.io/opencalls-site/#/call/open-call-ontwerp-akf-
+ award-kleinkunstwerk-amsterdams-kleinkunst-festival
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Open call ontwerp AKF Award (kleinkunstwerk)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3ba7e3fb25fac57d2e0a@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: PRO-subsidies (Kunstprojecten\, Onderzoek\, Kunstprogramm
+ a\, Invest) – ronde januari 2027
+DESCRIPTION:Stroom Den Haag · https://stroom.nl/en/stroom-for-artists/fina
+ ncial-support
+URL:https://boazhoek.github.io/opencalls-site/#/call/pro-subsidies-kunstpro
+ jecten-onderzoek-kunstprogramma-invest-ronde-januari-2027-stroom-den
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: PRO-subsidies (Kunstprojecten\, Onderzoek\, Kuns
+ tprogramma\, Invest) – ronde januari 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc56c4f1ed5108363191@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Projectsubsidies 2026-2028
+DESCRIPTION:Amsterdams Fonds voor de Kunst (AFK) · https://www.amsterdamsf
+ ondsvoordekunst.nl/en/aanvragen/projectsubsidies-2026-2028/projectsubsidie
+ s-categorie-3/
+URL:https://boazhoek.github.io/opencalls-site/#/call/projectsubsidies-2026-
+ 2028-amsterdams-fonds-voor-de-kunst-afk
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Projectsubsidies 2026-2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e183868381b4167f0b9c@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Projectbijdrage Cultuurfonds Gelderland
+DESCRIPTION:Cultuurfonds Gelderland (Prins Bernhard Cultuurfonds) · https:
+ //www.cultuurfonds.nl/gelderland
+URL:https://boazhoek.github.io/opencalls-site/#/call/projectbijdrage-cultuu
+ rfonds-gelderland-cultuurfonds-gelderland-prins-bernhard-cultuurfond
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Projectbijdrage Cultuurfonds Gelderland
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e25daf9ecd1409e9b1a@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Deadline: De Ateliers – call for applications 2027
+DESCRIPTION:De Ateliers · https://www.e-flux.com/announcements/6788765/cal
+ l-for-applications-2027
+URL:https://boazhoek.github.io/opencalls-site/#/call/de-ateliers-call-for-a
+ pplications-2027-de-ateliers
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: De Ateliers – call for applications 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e5d288d31d791b5c9f88@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: AIR Dwingeloo – residentie voorjaar 2027
+DESCRIPTION:Galerie Dwingeloo · https://galeriedwingeloo.nl/exposities/ope
+ n-call-air
+URL:https://boazhoek.github.io/opencalls-site/#/call/air-dwingeloo-resident
+ ie-voorjaar-2027-galerie-dwingeloo
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: AIR Dwingeloo – residentie voorjaar 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:38a08e95196712edb33e@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Subsidie Cultuurversterking en cultuurinnovatie NSPD (laa
+ tste ronde)
+DESCRIPTION:Provincie Zeeland · https://www.zeeland.nl/subsidie-aanvragen/
+ overzicht-subsidieregelingen/cultuurversterking-en-cultuurinnovatie-NSPD
+URL:https://boazhoek.github.io/opencalls-site/#/call/subsidie-cultuurverste
+ rking-en-cultuurinnovatie-nspd-laatste-ronde-provincie-zeeland
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Subsidie Cultuurversterking en cultuurinnovatie 
+ NSPD (laatste ronde)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4dada7e1fd5d649f4424@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Deadline: Open Call Hedendaags Gebruik van Ambacht
+DESCRIPTION:Stimuleringsfonds Creatieve Industrie · https://www.stimulerin
+ gsfonds.nl/en/grants/open-call-contemporary-use-of-crafts-5
+URL:https://boazhoek.github.io/opencalls-site/#/call/open-call-hedendaags-g
+ ebruik-van-ambacht-stimuleringsfonds-creatieve-industrie
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Open Call Hedendaags Gebruik van Ambacht
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3b5d14ff1b07cc2ca6c@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Culture Moves Europe – Individual Mobility
+DESCRIPTION:Goethe-Institut / Europese Commissie (Creative Europe) · https
+ ://www.goethe.de/culturemoveseurope
+URL:https://boazhoek.github.io/opencalls-site/#/call/culture-moves-europe-i
+ ndividual-mobility-goethe-institut-europese-commissie-creative-europ
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Culture Moves Europe – Individual Mobility
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a1061b961874011e728f@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Rijksakademie residency 2028 – aanmelding
+DESCRIPTION:Rijksakademie van beeldende kunsten · https://rijksakademie.nl
+ /en/residency-apply/apply
+URL:https://boazhoek.github.io/opencalls-site/#/call/rijksakademie-residenc
+ y-2028-aanmelding-rijksakademie-van-beeldende-kunsten
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Rijksakademie residency 2028 – aanmelding
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9318300d88c04915e5ce@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Kunststipendium Woldwijk 2027 – 'Mijlpaal'
+DESCRIPTION:Woldwijk · https://woldwijk.nl/kunststipendium-woldwijk/
+URL:https://boazhoek.github.io/opencalls-site/#/call/kunststipendium-woldwi
+ jk-2027-mijlpaal-woldwijk
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Kunststipendium Woldwijk 2027 – 'Mijlpaal'
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d9d18050b9d0a0f29417@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Open call 'Orde van de natuur' – expositie 2027
+DESCRIPTION:Het MOW | Museum Westerwolde · https://www.hetmow.nl/bericht/o
+ pen-call-orde-van-de-natuur
+URL:https://boazhoek.github.io/opencalls-site/#/call/open-call-orde-van-de-
+ natuur-expositie-2027-het-mow-museum-westerwolde
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Open call 'Orde van de natuur' – expositie 202
+ 7
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dcc9e25b0d957059fad9@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: Projectsubsidie cultuur gemeente Utrecht – rondes 2027
+DESCRIPTION:Gemeente Utrecht · https://loket.digitaal.utrecht.nl/nl/produc
+ ten/projectsubsidie-cultuur-aanvragen
+URL:https://boazhoek.github.io/opencalls-site/#/call/projectsubsidie-cultuu
+ r-gemeente-utrecht-rondes-2027-gemeente-utrecht
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Projectsubsidie cultuur gemeente Utrecht – ron
+ des 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81018bf58a1567de6f38@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Subsidie kunst- en cultuurprojecten\, categorie A
+DESCRIPTION:Gemeente Den Haag · https://www.denhaag.nl/nl/subsidies/subsid
+ ies-cultuur-en-evenementen/subsidie-kunst-en-cultuurprojecten-aanvragen/
+URL:https://boazhoek.github.io/opencalls-site/#/call/subsidie-kunst-en-cult
+ uurprojecten-categorie-a-gemeente-den-haag
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Subsidie kunst- en cultuurprojecten\, categorie 
+ A
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f366df5ce83f0b8da2c3@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Open Call VONK Lichtkunstfestival 2027 – Nieuwe Horizon
+DESCRIPTION:VONK Lichtkunstfestival (Aan de Slinger) · https://vonkfestiva
+ l.nl/open-call-2027/
+URL:https://boazhoek.github.io/opencalls-site/#/call/open-call-vonk-lichtku
+ nstfestival-2027-nieuwe-horizon-vonk-lichtkunstfestival-aan-de-sling
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Open Call VONK Lichtkunstfestival 2027 – Nieuw
+ e Horizon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d2d69c362b77bf7f138f@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Deadline: Residency (residentieplekken binnen- en buitenland)
+DESCRIPTION:Mondriaan Fonds · https://www.mondriaanfonds.nl/en/apply-for-a
+ -grant/calendar/
+URL:https://boazhoek.github.io/opencalls-site/#/call/residency-residentiepl
+ ekken-binnen-en-buitenland-mondriaan-fonds
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Residency (residentieplekken binnen- en buitenla
+ nd)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86ad2bb774a39b1d9933@opencalls
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Open Call Maker Festival Twente 2027
+DESCRIPTION:Tetem · https://tetem.nl/event/mft-open-call-2027/
+URL:https://boazhoek.github.io/opencalls-site/#/call/open-call-maker-festiv
+ al-twente-2027-tetem
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week left: Open Call Maker Festival Twente 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
