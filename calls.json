@@ -82,5 +82,33 @@
   "first_seen": "2026-11-24T14:00:08+00:00",
   "timing": "",
   "expected": ""
+ },
+ {
+  "title": "Subsidies",
+  "organizer": "Stimuleringsfonds Creatieve Industrie",
+  "type": "open call",
+  "place": "Nederland",
+  "deadline": "",
+  "deadline_text": "",
+  "status": "Check",
+  "who_can_apply": null,
+  "pays_artist": null,
+  "entry_fee": null,
+  "link": "https://www.stimuleringsfonds.nl/zoek",
+  "found_via": "stimuleringsfonds.nl",
+  "evidence": "Inloggen",
+  "reviewed": true,
+  "applicant": "",
+  "years_min": null,
+  "years_max": null,
+  "max_age": null,
+  "students_ok": null,
+  "residence": "",
+  "fields": [],
+  "offers": [],
+  "series": "creatieve industrie stimuleringsfonds subsidies",
+  "first_seen": "2026-12-19T19:15:13+00:00",
+  "timing": "",
+  "expected": ""
  }
 ]
