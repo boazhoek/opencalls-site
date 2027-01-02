@@ -80,7 +80,7 @@
   "place": "Utrecht",
   "deadline": "2027-01-01",
   "deadline_text": "vanaf 1 januari 2027 weer aanvragen (budget 2026 op)",
-  "status": "Open",
+  "status": "Closed",
   "who_can_apply": "particulieren, stichtingen, bedrijven zonder eerdere cultuursubsidie van de gemeente",
   "pays_artist": "max €2.500",
   "entry_fee": "",
@@ -141,7 +141,7 @@
   "series": "akf amsterdams award festival kleinkunst kleinkunstwerk ontwerp",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Ontwerp een nieuwe fysieke prijs voor de AKF Jury- en Publieksprijs; marktconforme ontwerp- en productievergoeding.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -187,7 +187,7 @@
   "series": "den haag invest januari kunstprogramma kunstprojecten onderzoek pro ronde stroom subsidies",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Subsidie van Stroom voor kunstprojecten en onderzoek van Haagse kunstenaars; zes aanvraagrondes in 2027.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -233,7 +233,7 @@
   "series": "afk amsterdams fonds kunst projectsubsidies",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Doorlopende projectsubsidie voor Amsterdamse makers in vier categorieën, van €1.500 tot boven €17.500.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -275,7 +275,7 @@
   "series": "bernhard cultuurfonds gelderland prins projectbijdrage",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Bijdrage voor cultuurprojecten van regionaal belang in Gelderland; vooraanvraag via een stichting of vereniging.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -314,7 +314,7 @@
   "series": "applications ateliers",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Atelierprogramma met jaarlijks stipendium voor beeldend kunstenaars aan het begin van hun carrière.",
-  "checked": "2027-01-01T14:42:30+00:00",
+  "checked": "2027-01-02T13:00:55+00:00",
   "details": {},
   "who": [
    [
@@ -355,7 +355,7 @@
   "series": "air dwingeloo galerie residentie voorjaar",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Residentie van tien weken in Dwingeloo voor jonge schilders en tekenaars, met vrij verblijf en €1.000.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -401,7 +401,7 @@
   "series": "cultuurinnovatie cultuurversterking en laatste nspd provincie ronde subsidie zeeland",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Subsidie €5.000–€100.000 voor culturele projecten in Borsele, Terneuzen of Vlissingen; ook voor zzp-kunstenaars.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -443,7 +443,7 @@
   "series": "ambacht creatieve gebruik hedendaags industrie stimuleringsfonds van",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Subsidie €10.000–€30.000 voor samenwerking tussen een ambachtsprofessional en een ontwerper, architect of digitale maker.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -485,7 +485,7 @@
   "series": "commissie creative culture europe europese goethe individual institut mobility moves",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "EU-reisbeurs (7–60 dagen) voor een project met een partner in een ander Creative Europe-land.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -527,7 +527,7 @@
   "series": "aanmelding beeldende kunsten residency rijksakademie van",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Tweejarige residentie met atelier en stipendium van €21.600 per jaar; aanmelden van 1 januari tot 1 februari.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -569,7 +569,7 @@
   "series": "kunststipendium mijlpaal woldwijk",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Stipendium van €1.000 voor een kunstwerk rond thema 'Mijlpaal' bij 10 jaar Woldwijk.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -615,7 +615,7 @@
   "series": "expositie mow museum natuur orde van westerwolde",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Open call voor een museumexpositie in Bellingwolde, april–oktober 2027; museum rekent 25% verkoopcommissie.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -654,7 +654,7 @@
   "series": "cultuur gemeente projectsubsidie rondes utrecht",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Subsidie voor een cultureel project met presentatie in Utrecht; ook particulieren en zzp'ers kunnen aanvragen.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -700,7 +700,7 @@
   "series": "categorie cultuurprojecten den en gemeente haag kunst subsidie",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Gemeentelijke subsidie voor publieksgerichte kunstprojecten van Haagse kunstenaars, €2.000 tot €10.000 per project.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -746,7 +746,7 @@
   "series": "aan horizon lichtkunstfestival nieuwe slinger vonk",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Oproep voor licht-, projectie- en geluidswerken op Fort de Batterijen; vergoeding op basis van je eigen richtprijs.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -785,7 +785,7 @@
   "series": "binnen buitenland en fonds mondriaan residency residentieplekken",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Landelijke bijdrage voor een residentie op een van de partnerplekken van het Mondriaan Fonds.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -824,7 +824,7 @@
   "series": "festival maker tetem twente",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Doe mee aan Maker Festival Twente (6–9 mei 2027) in en rond Tetem; zelfstandige makers krijgen een vergoeding.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -863,7 +863,7 @@
   "series": "bijdrage fonds heij konijn",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Eenmalige bijdrage tot €2.500 voor masterclass, stage of eigen kunstproject voor pas afgestudeerde kunstenaars rond Arnhem.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -909,7 +909,7 @@
   "series": "",
   "first_seen": "2026-11-24T13:43:26+00:00",
   "summary": "",
-  "checked": "2027-01-01T14:44:57+00:00",
+  "checked": "2027-01-02T13:01:54+00:00",
   "details": {},
   "who": [],
   "money": {},
@@ -943,7 +943,7 @@
   "series": "",
   "first_seen": "2026-11-24T14:00:08+00:00",
   "summary": "",
-  "checked": "2027-01-01T14:45:01+00:00",
+  "checked": "2027-01-02T13:01:58+00:00",
   "details": {},
   "who": [],
   "money": {},
@@ -977,7 +977,7 @@
   "series": "creatieve industrie stimuleringsfonds subsidies",
   "first_seen": "2026-12-19T19:15:13+00:00",
   "summary": "",
-  "checked": "2027-01-01T14:45:04+00:00",
+  "checked": "2027-01-02T13:02:00+00:00",
   "details": {},
   "who": [],
   "money": {},
@@ -1015,7 +1015,7 @@
   "series": "cultuur cultuurlening ondernemen",
   "first_seen": "2026-12-19T22:15:29+00:00",
   "summary": "",
-  "checked": "2027-01-01T14:45:10+00:00",
+  "checked": "2027-01-02T13:02:06+00:00",
   "details": {},
   "who": [
    [
@@ -1054,7 +1054,7 @@
   "series": "cultuur debuutregeling overijssel provincie",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Subsidie tot €5.000 voor een eerste eigen werk van beginnende makers in Overijssel, zolang er budget is.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -1096,7 +1096,7 @@
   "series": "artist fonds jong mondriaan start talent werkbijdrage",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "€24.900 voor 12 maanden voor beeldend kunstenaars aan het begin van hun beroepspraktijk; doorlopend aan te vragen.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -1138,7 +1138,7 @@
   "series": "artist basic fonds mondriaan",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "€50.000 verspreid over 2–4 jaar voor ervaren beeldend kunstenaars met beperkt inkomen; doorlopend aan te vragen.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
@@ -1180,7 +1180,7 @@
   "series": "artist fonds mondriaan project",
   "first_seen": "2026-12-20T12:37:47+00:00",
   "summary": "Bijdrage voor een kunstproject: vast €2.785 per maand tot 6 maanden, of flexibel tot 12 maanden.",
-  "checked": "2027-01-01T14:58:06+00:00",
+  "checked": "2027-01-02T13:13:12+00:00",
   "details": {},
   "who": [
    [
